@@ -77,8 +77,6 @@ local apps = {
     N = "Notes",
     -- J: 公司优先打开 Chrome App Jetski Web，家里打开本地 Jetski / Antigravity
     J = {"Jetski Web", "Jetski", "Antigravity"},
-    -- A: 直接打开原生 Jetski / Antigravity
-    A = {"Jetski", "Antigravity"},
     -- D: 打开 Cider (Chrome App 或本地 App)
     D = "Cider",
     G = "Gemini",
