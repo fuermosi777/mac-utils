@@ -68,17 +68,17 @@ local apps = {
     -- M: 公司优先打开 Google Chat (Chrome App)，家里没有时打开 Messages
     M = {"Google Chat", "Messages"},
     C = "Google Chrome",
-    U = "Claude",
     -- T: 家里 Ghostty，公司 iTerm
     T = getPreferredTerminal(),
     X = "Xcode",
     V = "Visual Studio Code",
     H = "Things3",
     N = "Notes",
-    -- J: 公司优先打开 Chrome App Jetski Web，家里打开本地 Jetski / Antigravity
-    J = {"Jetski Web", "Jetski", "Antigravity"},
-    -- D: 打开 Cider (Chrome App 或本地 App)
-    D = "Cider",
+    -- A: 直接打开原生 Jetski / Antigravity
+    A = {"Jetski", "Antigravity"},
+    S = "ChatGPT",
+    -- D: 公司优先打开 Cider (Chrome App 或本地 App)，家里没有时打开 Claude
+    D = {"Cider", "Claude"},
     G = "Gemini",
     O = "Obsidian",
     P = "Photos"
