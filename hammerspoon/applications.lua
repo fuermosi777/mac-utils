@@ -75,7 +75,7 @@ local apps = {
     H = "Things3",
     N = "Notes",
     -- A: 直接打开原生 Jetski / Antigravity
-    A = {"Jetski", "Antigravity"},
+    A = {"Jetski Web", "Antigravity"},
     S = "ChatGPT",
     -- D: 公司优先打开 Cider (Chrome App 或本地 App)，家里没有时打开 Claude
     D = {"Cider", "Claude"},
